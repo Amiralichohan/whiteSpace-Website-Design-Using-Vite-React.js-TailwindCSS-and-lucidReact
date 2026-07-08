@@ -1,3 +1,4 @@
+
 const Plan = () => {
   return (
     <div className="   h-300  ">
@@ -78,6 +79,24 @@ const Plan = () => {
           </div>
         </div>
       </div>
+
+      
+
+    <div className="workcontainer bg-[#043873] h-120 w-full   ">
+      <div className="text px-40 py-30  mt-20 flex-col ">
+        <h1 className="  text-6xl font-bold text-white flex justify-center mb-5">Your work , everywhere you are</h1>
+        <p className="  text-gray-300 px-22  " >Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur officiis perferendis maiores, sunt, eum sed quos ratione <span className=" px-8"> doloremque iste debitis reiciendis laboriosam repellendus repellat ipsum neque eveniet nam quas expedita!</span> </p>
+        <div className="button flex justify-center mt-5">
+          
+          <button className=" mt-6 bg-blue-500  px-4 py-2 rounded hover:bg-blue-600 transition duration-300 text-white font-medium ">
+                Get Started
+                <span className="ml-2">→</span>
+              </button>
+        </div>
+        
+      </div>
+    </div>
+    
     </div>
   );
 };

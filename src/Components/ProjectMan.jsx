@@ -1,15 +1,15 @@
-import project from "../assets/Pictures/Project.png";
+
 import Vector from "../assets/Pictures/vector.png";
 import work from "../assets/Pictures/Work Together Image.png";
 
 const ProjectMan = () => {
   return (
     <div>
-      <div className="Hero flex mt-30 justify-between   ">
-        <div className="head  m-7 flex-col px-30 py-20 w-200 h-120  ">
+      <div className="Hero flex mt-10 justify-between    ">
+        <div className="head  m-7 flex-col px-15 py-20 w-200 h-120  ">
           <div className="heading text-6xl font-bold    ">
             Project <br /> Management
-            <img className="" src={Vector} alt="" />
+            <img className="w-90 px-6" src={Vector} alt="" />
           </div>
           <p className="text-lg mt-4  ">
             Images, videos, PDFs and audio files are supported. Create math
@@ -22,8 +22,8 @@ const ProjectMan = () => {
           </button>
         </div>
 
-        <div className="image w-220 h-140 m-8 ">
-          <img src={project} alt="Project" />
+        <div className="image w-200 h-100 m-15 ">
+          <img className="rounded-3xl shadow-indigo-300 shadow-2xl  " src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmXa7fcWBj5V_sE1QFLNERVujS4ejDquyhKWc6jB9MOg&s=10" alt="" />
         </div>
       </div>
 

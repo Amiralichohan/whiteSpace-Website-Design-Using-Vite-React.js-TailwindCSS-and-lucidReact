@@ -11,7 +11,7 @@ const Navbar = () => {
           href="#"
           className="flex gap-2 text-gray-300 text-lg font-semibold hover:text-gray-500 transition duration-300"
         >
-          Home 
+         Product
           <span className="mt-1 ">< ChevronDown /></span>
         
         </a>
@@ -19,21 +19,21 @@ const Navbar = () => {
           href="#"
           className="flex gap-2 text-gray-300 text-lg font-semibold hover:text-gray-500 transition duration-300"
         >
-          About
+          Solution
           <span className="mt-1 ">< ChevronDown /></span>
         </a>
         <a
           href="#"
           className="flex gap-2 text-gray-300 text-lg font-semibold hover:text-gray-500 transition duration-300"
         >
-          Contact
+          Resources
           <span className="mt-1 ">< ChevronDown /></span>
         </a>
         <a
           href="#"
           className="flex gap-2 text-gray-300 text-lg font-semibold hover:text-gray-500 transition duration-300"
         >
-          Settings
+          Pricing
           <span className="mt-1 ">< ChevronDown /></span>
         </a>
       </div>

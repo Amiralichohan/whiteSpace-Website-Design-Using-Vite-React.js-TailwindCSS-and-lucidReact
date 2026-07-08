@@ -4,6 +4,9 @@ import ProjectMan from "./Components/ProjectMan.jsx"
 import Extension from "./Components/Extension.jsx"
 import { Custome } from "./Components/Custome.jsx"
 import Plan from "./Components/Plan.jsx"
+import Sponser from "./Components/Sponser.jsx"
+import Client from "./Components/Client .jsx"
+import Footer from "./Components/Footer.jsx"
 
 
 
@@ -16,6 +19,9 @@ const App = () => {
       <Extension/>
       <Custome/>
       <Plan/>
+      <Sponser/>
+      <Client/>
+      <Footer/>
     </div>
    
   )

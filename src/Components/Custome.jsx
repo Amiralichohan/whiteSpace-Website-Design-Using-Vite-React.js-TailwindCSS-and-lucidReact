@@ -1,15 +1,11 @@
-import extension from "../assets/Pictures/Extension.png";
+
 
 export const Custome = () => {
   return (
     <div className="section">
-      <div className="Container  w-full h-135 flex mt-10">
+      <div className="Container  w-full h-135 flex mt-10 px-5 gap-6 ">
         <div className="picture w-160 px-18 py-15   rounded-md ">
-          <img
-            className=" rounded-2xl shadow-2xs"
-            src={extension}
-            alt="Extension"
-          />
+          <img className="rounded-3xl shadow-indigo-700 shadow-2xl " src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1PFrzWUyVE6UBo0QwMceSz3IK7DA-ySml-WbX4Xiq4g&s=10" alt="" />
         </div>
         <div className="head  flex-col  px-22 py-40 ">
           <div className="heading text-6xl font-bold  ">Custome it Your needs</div>
